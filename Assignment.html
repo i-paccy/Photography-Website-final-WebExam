@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IP Lab Photography</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+/* Navigation */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:black;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:35px;
+font-weight:bold;
+color:gold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-size:18px;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:gold;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.6);
+}
+
+.hero-content{
+position:relative;
+z-index:1;
+}
+
+.hero h1{
+font-size:70px;
+color:gold;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:24px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:gold;
+color:black;
+text-decoration:none;
+margin:10px;
+font-weight:bold;
+border-radius:5px;
+transition:.4s;
+}
+
+.btn:hover{
+background:white;
+transform:scale(1.05);
+}
+
+/* About */
+
+.about{
+padding:100px 10%;
+background:#181818;
+}
+
+.about h2{
+font-size:45px;
+color:gold;
+margin-bottom:20px;
+text-align:center;
+}
+
+.about p{
+font-size:20px;
+line-height:1.8;
+text-align:center;
+max-width:900px;
+margin:auto;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+nav ul li{
+margin:10px;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+
+
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">IP Lab</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>IP Lab Photography</h1>
+
+<p>Capturing Every Moment, Creating Memories Forever.</p>
+
+<a href="#gallery" class="btn">View Gallery</a>
+
+<a href="#contact" class="btn">Book Now</a>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<h2>About IP Lab</h2>
+
+<p>
+
+IP Lab is a professional photography and videography company dedicated to preserving life's most memorable moments. We specialize in wedding photography, graduation ceremonies, birthdays, corporate events, church functions, portraits, traditional ceremonies, and much more. Every picture tells a story, and our mission is to make every story unforgettable through creativity, passion, and professionalism.
+
+</p>
+
+</section>
+
+<!-- ================= SERVICES ================= -->
+
+<section id="services" style="padding:80px 8%; background:#111; color:white;">
+
+<h1 style="text-align:center; font-size:45px; color:gold; margin-bottom:20px;">
+Our Services
+</h1>
+
+<p style="text-align:center; font-size:18px; margin-bottom:50px;">
+We capture every special moment with creativity and professionalism.
+</p>
+
+<div style="display:flex; flex-wrap:wrap; justify-content:center; gap:30px;">
+
+<div style="background:#1b1b1b; width:300px; padding:30px; border-radius:10px; text-align:center; transition:.4s;">
+<h2 style="color:gold;">💍 Wedding Photography</h2>
+<p style="margin-top:20px; line-height:28px;">
+Traditional weddings, church weddings, receptions and engagement sessions.
+</p>
+</div>
+
+<div style="background:#1b1b1b; width:300px; padding:30px; border-radius:10px;">
+<h2 style="color:gold;">🎓 Graduation</h2>
+<p style="margin-top:20px; line-height:28px;">
+Capture your graduation memories with friends and family forever.
+</p>
+</div>
+
+<div style="background:#1b1b1b; width:300px; padding:30px; border-radius:10px;">
+<h2 style="color:gold;">🎉 Events</h2>
+<p style="margin-top:20px; line-height:28px;">
+Birthdays, conferences, concerts, church events and corporate functions.
+</p>
+</div>
+
+<div style="background:#1b1b1b; width:300px; padding:30px; border-radius:10px;">
+<h2 style="color:gold;">📸 Portraits</h2>
+<p style="margin-top:20px; line-height:28px;">
+Professional indoor and outdoor portrait photography.
+</p>
+</div>
+
+<div style="background:#1b1b1b; width:300px; padding:30px; border-radius:10px;">
+<h2 style="color:gold;">🎥 Videography</h2>
+<p style="margin-top:20px; line-height:28px;">
+High quality video coverage for weddings, events and documentaries.
+</p>
+</div>
+
+<div style="background:#1b1b1b; width:300px; padding:30px; border-radius:10px;">
+<h2 style="color:gold;">🚁 Drone Coverage</h2>
+<p style="margin-top:20px; line-height:28px;">
+Beautiful aerial photography and cinematic drone videos.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= GALLERY ================= -->
+
+<section id="gallery" style="padding:80px 8%; background:#181818;">
+
+<h1 style="text-align:center; color:gold; font-size:45px; margin-bottom:20px;">
+Featured Gallery
+</h1>
+
+<p style="text-align:center; margin-bottom:50px; font-size:18px;">
+Some of our latest photography projects.
+</p>
+
+<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px;">
+
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80"
+style="width:100%; height:280px; object-fit:cover; border-radius:10px;">
+
+<img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=800&q=80"
+style="width:100%; height:280px; object-fit:cover; border-radius:10px;">
+
+<img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=800&q=80"
+style="width:100%; height:280px; object-fit:cover; border-radius:10px;">
+
+<img src="https://images.unsplash.com/photo-1513278974582-3e1b4a4fa21f?auto=format&fit=crop&w=800&q=80"
+style="width:100%; height:280px; object-fit:cover; border-radius:10px;">
+
+<img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=800&q=80"
+style="width:100%; height:280px; object-fit:cover; border-radius:10px;">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80"
+style="width:100%; height:280px; object-fit:cover; border-radius:10px;">
+
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80"
+style="width:100%; height:280px; object-fit:cover; border-radius:10px;">
+
+<img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80"
+style="width:100%; height:280px; object-fit:cover; border-radius:10px;">
+
+<img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=800&q=80"
+style="width:100%; height:280px; object-fit:cover; border-radius:10px;">
+
+<img src="https://images.unsplash.com/photo-1504593811423-6dd665756598?auto=format&fit=crop&w=800&q=80"
+style="width:100%; height:280px; object-fit:cover; border-radius:10px;">
+
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80"
+style="width:100%; height:280px; object-fit:cover; border-radius:10px;">
+
+<img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80"
+style="width:100%; height:280px; object-fit:cover; border-radius:10px;">
+
+</div>
+
+</section>
+
+<!-- ================= STATISTICS ================= -->
+
+<section style="padding:80px 8%; background:black; color:white;">
+
+<div style="display:flex; flex-wrap:wrap; justify-content:space-around; text-align:center;">
+
+<div style="margin:20px;">
+<h1 style="font-size:60px; color:gold;">500+</h1>
+<p>Events Covered</p>
+</div>
+
+<div style="margin:20px;">
+<h1 style="font-size:60px; color:gold;">1000+</h1>
+<p>Happy Clients</p>
+</div>
+
+<div style="margin:20px;">
+<h1 style="font-size:60px; color:gold;">8+</h1>
+<p>Years Experience</p>
+</div>
+
+<div style="margin:20px;">
+<h1 style="font-size:60px; color:gold;">50+</h1>
+<p>Awards</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= BOOKING CALL TO ACTION ================= -->
+
+<section style="background:#111; padding:80px 8%; text-align:center; color:white;">
+
+    <h2 style="font-size:45px; color:gold; margin-bottom:20px;">
+        Ready to Capture Your Special Moments?
+    </h2>
+
+    <p style="max-width:850px; margin:0 auto 25px auto; font-size:19px; line-height:1.8; color:#ddd;">
+        Thank you for exploring our portfolio. We would be honored to capture the unforgettable moments of your special event. Whether you're planning a wedding, graduation, birthday celebration, corporate event, church ceremony, family photoshoot, or any other occasion, <strong>IP Lab</strong> is here to provide professional photography and videography services tailored to your needs.
+    </p>
+
+    <p style="max-width:850px; margin:0 auto 40px auto; font-size:18px; line-height:1.8; color:#bbb;">
+        The next step is simple. Click the <strong>"Book Your Event"</strong> button below, complete our booking form with your event details, and our team will get in touch to confirm your reservation and discuss your requirements.
+    </p>
+
+    <a href="Booking.php"
+       style="display:inline-block;
+              background:gold;
+              color:#111;
+              text-decoration:none;
+              padding:18px 45px;
+              font-size:20px;
+              font-weight:bold;
+              border-radius:8px;
+              margin-right:15px;">
+        📅 Book Your Event
+    </a>
+
+    <a href="#contact"
+       style="display:inline-block;
+              background:transparent;
+              color:white;
+              text-decoration:none;
+              padding:18px 45px;
+              font-size:20px;
+              border:2px solid gold;
+              border-radius:8px;">
+        📞 Contact Us
+    </a>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer id="contact" style="background:#000; color:white; padding:50px 8%;">
+
+<div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:30px;">
+
+    <!-- Company Info -->
+    <div>
+        <h2 style="color:gold; font-size:32px; margin-bottom:15px;">IP Lab</h2>
+        <p style="max-width:350px; line-height:28px; color:#ccc;">
+            We capture your most precious moments through professional photography
+            and videography. Every picture tells a beautiful story.
+        </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+        <h3 style="color:gold; margin-bottom:15px;">Quick Links</h3>
+
+        <p><a href="#" style="color:white; text-decoration:none;">Home</a></p>
+        <p><a href="#about" style="color:white; text-decoration:none;">About</a></p>
+        <p><a href="#services" style="color:white; text-decoration:none;">Services</a></p>
+        <p><a href="#gallery" style="color:white; text-decoration:none;">Gallery</a></p>
+
+    </div>
+
+    <!-- Contact -->
+    <div>
+
+        <h3 style="color:gold; margin-bottom:15px;">Contact Us</h3>
+
+        <p>📞 +250 7XX XXX XXX</p>
+
+        <p>✉️ info@iplab.rw</p>
+
+        <p>📍 Kigali, Rwanda</p>
+
+    </div>
+
+</div>
+
+<hr style="margin:40px 0; border:1px solid #333;">
+
+<!-- Social Media -->
+
+<div style="text-align:center; margin-bottom:30px;">
+
+<h2 style="color:gold; margin-bottom:20px;">Follow Us</h2>
+
+<a href="https://facebook.com" target="_blank"
+style="display:inline-block; text-decoration:none; color:white; font-size:35px; margin:15px;">
+📘
+</a>
+
+<a href="https://instagram.com" target="_blank"
+style="display:inline-block; text-decoration:none; color:white; font-size:35px; margin:15px;">
+📸
+</a>
+
+<a href="https://x.com" target="_blank"
+style="display:inline-block; text-decoration:none; color:white; font-size:35px; margin:15px;">
+𝕏
+</a>
+
+<a href="https://youtube.com" target="_blank"
+style="display:inline-block; text-decoration:none; color:white; font-size:35px; margin:15px;">
+▶️
+</a>
+
+<a href="https://wa.me/250700000000" target="_blank"
+style="display:inline-block; text-decoration:none; color:white; font-size:35px; margin:15px;">
+💬
+</a>
+
+</div>
+
+<!-- Copyright -->
+
+<div style="text-align:center; color:#aaa; font-size:15px;">
+
+<p>
+© 2026 <span style="color:gold;">IP Lab Photography</span>. All Rights Reserved.
+</p>
+
+<p style="margin-top:10px;">
+Designed with ❤️ by IP Lab.
+</p>
+
+</div>
+
+</footer>
+
+</body>
+</html>
